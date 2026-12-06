@@ -11,7 +11,7 @@ Languages:HTML5, CSS3
 Tools:Code editor 
 Frameworks/Libraries:** None (zero external dependencies)
 How It Was Made & Problems Fixed
-I started with a basic HTML layout and iterated through several designs—moving from a standard template to a retro 90s layout, and finally settling on a natural, un-trapped single-page flow. 
+I started with a basic HTML layout and iterated through several designs—moving from a standard template to many different designs, and finally settling on a natural, un-trapped single-page flow. 
 Some specific challenges I fixed along the way:
 Custom Purple Cursor: Replaced broken external cursor links with an embedded inline SVG purple arrow cursor so it loads reliably for everyone.
 CSS Syntax & Layout: Fixed missing brackets, cleaned up CSS variables, and forced left-to-right alignment.
