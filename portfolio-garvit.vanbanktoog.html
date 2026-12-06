@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>garvit/vanabnktoog</title>
+        <style>
+             /* Custom retro purple cursor for the whole page */
+        * {
+            cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><polygon points='0,0 0,20 5,15 9,23 12,21 8,13 15,13' fill='purple' stroke='white' stroke-width='1.5'/></svg>"), auto;
+        }
+        body{
+            background-color: red;
+            color: black;
+            font-family: 'Times New Roman', Times, serif;
+            margin: 15px;
+
+
+        }
+        .title{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            margin: 0 0 10px 0;
+
+        }
+        a{color:blue;}
+        a:visited{color: purple;}
+
+        .under-construction {font-weight: bold;
+            animation:blink 1s step-start infinite;
+        }
+
+        @keyframes blink{
+            50%{opacity: 0;}
+        }
+
+        .ticker{
+            overflow: hidden;
+            white-space: nowrap;
+            border-top: 1px solid black;
+            border-bottom: 1px solid black;
+            padding: 4px ;
+            margin: 10px;
+
+        }
+        .ticker span{
+            display: inline-block;
+            padding-left: 100%;
+            animation: ticker-scroll 18s linear infinite;
+        }
+
+        @keyframes ticker-scroll{
+            from{transform: translateX(0);}
+            to{transform: translateX(-100%);}
+        }
+
+            .frame{
+                width: 75%;
+                margin: 20px auto;
+                border: 1px solid black;
+                padding: 15px;
+                background-color:lightpink ;
+
+            }
+            .footer{
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 11px;
+                text-align: right;
+                margin-top: 25px;
+            }
+            svg{
+                display: inline-block;
+                vertical-align: middle;
+                margin-right: 10px;
+                margin-bottom: 10px;
+
+            }
+        </style>
+
+    </head>
+    <body>
+        <!--TOP HEADER & NAV-->
+        <h3 class="title">garvit / vanabnktoog</h3>
+        <hr>
+
+        <P>
+            <a href="#about">About</a> &bull;
+        <a href="#projects">Projects</a> &bull;
+        <a href="#blog">Blog</a> &bull;
+        <a href="#recommendations">Recommendations</a> &bull;
+        <a href="#contact">Contact</a> &nbsp;|&nbsp;
+        <a href="https://github.com" target="_blank">GitHub</a> &bull;
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a> &bull;
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+
+            </P>
+
+            <!--upcomming updates -->
+            <p class="under-construction">more posts and sections are coming soon. </p>
+
+            <!-- TICKER -->
+    <div class="ticker">
+        <span> Welcome to  iThink </span>
+    </div>
+
+    <!-- MEME 1 & 2 (Directly embedded SVGs) -->
+    <p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="208" height="148" viewBox="0 0 208 148">
+
+            <rect width="208" height="148" fill="deepskyblue"/>
+             <ellipse cx="104" cy="76" rx="62" ry="48" fill="limegreen"/>
+            <ellipse cx="104" cy="76" rx="47" ry="35" fill="darkgreen"/>
+            <ellipse cx="104" cy="76" rx="32" ry="23" fill="lawngreen"/>
+            <ellipse cx="104" cy="76" rx="16" ry="11" fill="black"/>
+            <text x="6" y="22" font-size="20" font-family="impact,sans-serif" fill="white" stroke="black" stroke-width="1.2" textLength="196" lengthAdjust="spacingAndGlyphs">WUBBA LUBBA DUB DUB </text>
+            <text x="6" y="141" font-size="18" font-family="impact, sans-serif" fill="white" stroke="black" stroke-width="1.2" textLength="196" lengthAdjust="spacingAndGlyphs">i am garvit and i build shit </text>
+            </svg>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="152" height="142" viewBox="0 0 152 142">
+            <rect width="152" height="142" fill="lightskyblue"/>
+            <polygon points="0,100 40,45 85,100" fill="slategray"/>
+            <polygon points="55,100 110,35 152,100" fill="gray"/>
+            <rect y="100" width="152" height="42" fill="white"/>
+            <circle cx="30" cy="98" r="13" fill="orangered"/>
+            <circle cx="62" cy="98" r="13" fill="royalblue"/>
+            <circle cx="94" cy="98" r="13" fill="forestgreen"/>
+            <circle cx="126" cy="98" r="13" fill="gold"/>
+            <text x="6" y="24" font-size="22" font-family="impact,sans-serif" fill="white" stroke="black" stroke-width="1.2">RESPECT MY </text>
+             <text x="6" y="132" font-size="22" font-family="Impact, sans-serif" fill="white" stroke="black" stroke-width="1.2">AUTHORITAH</text>
+        </svg>
+    </p>
+<!--about me-->
+<p id="about">
+    <a href="#about">about me </a>: hey, i'm <b> garvit </b> (aka <b>vanbanktoog</b>)
+    i like to do cool and iconic shit(not like kim k.), i always test my luck with math and physics problems, i fck around and find out,for the times when i don't, i quit, 
+    for the mods on discord math server, i don't know a lot about math i just go there to shitpost and crack a few jokes maybe. i have a love hate relationship with 12AbBa i love him, he hates me.
+    apologies for the rather dry conversation. i suck at conversation -_- 
+    for the people who r confused about how i got into research, maths and physics, cuz to me it sounds badass, cool and something real men do [(i sound like a fcking chud when i say that ) and (it turns out it's something AI does idk about real men )]
+    <p>i hate when GIRLS die.</p>
+    </p>
+    <!-- PROJECTS -->
+    <p id="projects">
+        <a href="#projects">my portfolio </a> [HTML / CSS]: hand coded by me (ultra rare) this is a 1of1 website
+    </p>
+
+    <p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="237" height="56" viewBox="0 0 237 56">
+            <rect width="237" height="56" fill="khaki"/>
+            <ellipse cx="38" cy="30" rx="30" ry="15" fill="olivedrab"/>
+            <circle cx="22" cy="26" r="2" fill="darkolivegreen"/>
+            <circle cx="36" cy="34" r="2" fill="darkolivegreen"/>
+            <circle cx="50" cy="25" r="2" fill="darkolivegreen"/>
+            <circle cx="56" cy="33" r="2" fill="darkolivegreen"/>
+            <text x="76" y="24" font-size="20" font-family="Impact, sans-serif" fill="white" stroke="black" stroke-width="1" textLength="154" lengthAdjust="spacingAndGlyphs">I AM PICKLE RICK!</text>
+            <text x="76" y="46" font-size="15" font-family="Impact, sans-serif" fill="white" stroke="black" stroke-width="1" textLength="154" lengthAdjust="spacingAndGlyphs">SOLVING NUMBER THEORY</text>
+        </svg>
+    </p>
+
+
+    <p><a href="#projects"> maths notes &amp; puzzles</a> [math/logic]: a growing collection of un-solved problems,
+        probability behind gambeling, number theory curiosities, and problem solving logs.</p> 
+
+          
+    <!-- BLOG SECTION -->
+  <p id="blog"><a href="#blog">Blog</a>: iThink, dev logs, and updates written naturally down the page.</p>
+
+   <p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="103" height="41" viewBox="0 0 103 41">
+            <rect width="103" height="41" fill="orange"/>
+            <text x="4" y="17" font-size="14" font-family="Impact, sans-serif" fill="white" stroke="black" stroke-width="0.8" textLength="95" lengthAdjust="spacingAndGlyphs">THEY KILLED THE BORDERS</text>
+            <text x="4" y="36" font-size="14" font-family="Impact, sans-serif" fill="white" stroke="black" stroke-width="0.8">YOU BASTARDS</text>
+        </svg>
+    </p>
+
+    <!--blog SEARCH-->
+    <p>
+        <label for="blog-search"><b> search post :</b> </label><br>
+        <input type="text" id="blog-search" placeholder="girls, women ">
+        </p>
+
+    <div id="blog-posts"></div>
+
+        <p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="74" height="50" viewBox="0 0 74 50">
+            <rect width="74" height="50" fill="black"/>
+            <ellipse cx="37" cy="27" rx="22" ry="13" fill="limegreen"/>
+            <ellipse cx="37" cy="27" rx="12" ry="6" fill="black"/>
+            <text x="3" y="12" font-size="11" font-family="Impact, sans-serif" fill="white" textLength="68" lengthAdjust="spacingAndGlyphs">NO FRAMEWORKS</text>
+            <text x="3" y="47" font-size="11" font-family="Impact, sans-serif" fill="white">MORTY</text>
+        </svg>
+    </p>
+
+
+    <!--recommensation-->
+    <p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="55" height="19" viewBox="0 0 55 19">
+            <rect width="55" height="19" fill="purple"/>
+            <text x="4" y="15" font-size="13" font-family="Impact, sans-serif" fill="yellow">DROP IT</text>
+        </svg>
+    </p>
+
+    <p id="recommendations"><a href="#recommendations"> recommendations</a>: drop a movie, joke or music ; below  </p>
+
+
+    <p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="290" height="37" viewBox="0 0 290 37">
+            <rect width="290" height="37" fill="black"/>
+            <text x="5" y="28" font-size="26" font-family="Impact, sans-serif" fill="white" stroke="red" stroke-width="0.8" textLength="280" lengthAdjust="spacingAndGlyphs">SHOW ME WHAT YOU GOT</text>
+        </svg>
+    </p>
+
+    <form action="mailto:vanbanktoog@gmail.com" method="post" enctype="text/plain">
+        <p>
+            <label for="rec-name"><b>Your Name (Optional):</b></label><br>
+            <input type="text" id="rec-name" name="name" placeholder="Anonymous">
+        </p>
+        <p>
+            <label for="rec-category"><b>Category:</b></label><br>
+            <select id="rec-category" name="category">
+                <option value="Movie">Movie Recommendation</option>
+                <option value="Math Book">Math Book Recommendation</option>
+                <option value="Joke">A Joke</option>
+                <option value="Music">Music / Song Recommendation</option>
+            </select>
+        </p>
+        <p>
+            <label for="rec-text"><b>Your Recommendation:</b></label><br>
+            <textarea id="rec-text" name="recommendation" rows="4" cols="50" required placeholder="Type your movie, book, joke, or song here..."></textarea>
+        </p>
+        <p><button type="submit">Submit Recommendation</button></p>
+    </form>
+
+    <!-- CONTACT FRAME -->
+    <div class="frame" id="contact">
+        <a href="#contact">Get in touch (no diddy)</a>: You can reach me directly via email at <a href="mailto:vanbanktoog@gmail.com">vanbanktoog@gmail.com</a> or connect with me using the social links at the top of the page.
+    </div>
+
+    <!-- VISITOR COUNTER -->
+    <p>Visitor #<span id="visitor-count">000001</span></p>
+
+    <div class="footer">
+        Garvit / vanbanktoog &bull;
+    </div>
+
+    <!-- SIMPLE SCRIPT FOR BLOG SEARCH & VISITOR COUNT -->
+    <script>
+        const blogPostsData = [
+            ["December 6, 2026", "GIRLS", "if you see me getting manipulated by a dark haired female with big brown eyes, a side part and a good sense of humor, Neurosurgeon billionaire, leave me alone this is my destiny while i yearn for an intellectual conversation and then making out."],
+            ["December 6, 2026", "my twin buddha", "I'm kinda like the Buddha if he was attached to earth desires but not at the same time. Like i could be enlightened and allat, if tomorrow wasen't a monday I often find myself relating to Buddha,because of his teachings, and whether the things we spend our lives chasing hold any meaning at all. my mind constantly wanders through questions of morality, knowledge, I'm drawn to the idea that liberation begins with understanding one's own mind. I don't claim to have found enlightenment, nor do I believe I ever truly will in an absolute sense. ig the point is not to arrive at some final truth, but to keep questioning."]
+        ];
+
+
+        function displayPosts(filterQuery) {
+            const query = filterQuery.trim().toLowerCase();
+            const container = document.getElementById("blog-posts");
+            let htmlOutput = "";
+
+            for (let i = 0; i < blogPostsData.length; i++) {
+                const date = blogPostsData[i][0];
+                const title = blogPostsData[i][1];
+                const text = blogPostsData[i][2];
+
+                if (query && title.toLowerCase().indexOf(query) === -1 && text.toLowerCase().indexOf(query) === -1) {
+                    continue;
+                }
+                htmlOutput += `<p><b>${title}</b> [${date.toUpperCase()}]: ${text}</p>`;
+            }
+            container.innerHTML = htmlOutput;
+        }
+
+        document.getElementById("blog-search").addEventListener("input", function(e) {
+            displayPosts(e.target.value);
+        });
+
+        displayPosts("");
+
+        // Simple visitor counter using browser storage
+        try {
+            const countKey = "vanbanktoogVisits";
+            let visits = (parseInt(localStorage.getItem(countKey), 10) || 0) + 1;
+            localStorage.setItem(countKey, visits);
+            document.getElementById("visitor-count").textContent = String(visits).padStart(6, "0");
+        } catch (err) {
+            document.getElementById("visitor-count").textContent = "1";
+        }
+    </script>
+    <p>pls don't email me ramdom bs. </p>
+    <p> the inspiration of this website was taked by another website of a probability professor idk his name some german name but i will add the link to his websit, his website is way coller than mine </p>
+    <p>https://mathcs.albion.edu/~<mbollman>
+    <Links class="html"></Links></p>
+    <p> i hate food.</p>
+
+
+</body>
+</html>
+
+
+
+
+
+
+ 
