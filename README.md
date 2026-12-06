@@ -9,7 +9,7 @@ Contact & Socials: Direct email and minimalist social links (GitHub, LinkedIn, I
 Tech Stack
 Languages:HTML5, CSS3
 Tools:Code editor 
-Frameworks/Libraries:** None (zero external dependencies)
+Frameworks/Libraries: None (zero external dependencies)
 How It Was Made & Problems Fixed
 I started with a basic HTML layout and iterated through several designs—moving from a standard template to many different designs, and finally settling on a natural, un-trapped single-page flow. 
 Some specific challenges I fixed along the way:
